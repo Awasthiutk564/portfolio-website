@@ -409,15 +409,15 @@
       "url": "https://github.com/Awasthiutk564",
       "avatar": "https://avatars.githubusercontent.com/u/241704042?v=4",
       "followers": 16,
-      "public_repos": 19
+      "public_repos": 21
     },
     "totals": {
       "repos": 14,
       "stars": 28,
       "forks": 7,
-      "contributions": 343,
-      "active_days": 83,
-      "current_streak": 6,
+      "contributions": 348,
+      "active_days": 84,
+      "current_streak": 7,
       "longest_streak": 11
     },
     "languages": {
@@ -1913,17 +1913,17 @@
       },
       {
         "date": "2026-11-28",
-        "count": 0
+        "count": 5
       }
     ]
   },
   "_meta": {
-    "built_at": "2026-11-28T03:59:49Z",
+    "built_at": "2026-11-28T13:16:00Z",
     "sources": {
       "manual": true,
       "linkedin": null,
       "resume": null,
-      "github": "2026-11-28T03:59:49Z"
+      "github": "2026-11-28T13:16:00Z"
     },
     "resume_pdf": false
   }
