@@ -355,6 +355,36 @@
       "featured": true
     },
     {
+      "title": "the cherry tree cafe",
+      "repo": "the-cherry-tree-cafe",
+      "tagline": null,
+      "description": null,
+      "tags": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/Awasthiutk564/the-cherry-tree-cafe",
+      "homepage": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-28T13:50:48Z",
+      "featured": false
+    },
+    {
+      "title": "ctc",
+      "repo": "ctc",
+      "tagline": null,
+      "description": "website for cherry tree cafe lkw",
+      "tags": [],
+      "url": "https://github.com/Awasthiutk564/ctc",
+      "homepage": null,
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-28T13:34:38Z",
+      "featured": false
+    },
+    {
       "title": "modulation classification signals",
       "repo": "modulation_classification_signals",
       "tagline": null,
@@ -409,13 +439,13 @@
       "url": "https://github.com/Awasthiutk564",
       "avatar": "https://avatars.githubusercontent.com/u/241704042?v=4",
       "followers": 16,
-      "public_repos": 21
+      "public_repos": 23
     },
     "totals": {
-      "repos": 14,
+      "repos": 16,
       "stars": 28,
       "forks": 7,
-      "contributions": 348,
+      "contributions": 356,
       "active_days": 84,
       "current_streak": 7,
       "longest_streak": 11
@@ -423,10 +453,10 @@
     "languages": {
       "C": 33497028,
       "Python": 928487,
-      "TypeScript": 657569,
-      "CSS": 128836,
+      "TypeScript": 825935,
+      "CSS": 129579,
       "HTML": 124644,
-      "JavaScript": 109220,
+      "JavaScript": 109685,
       "C++": 23237,
       "TeX": 360
     },
@@ -1913,17 +1943,17 @@
       },
       {
         "date": "2026-11-28",
-        "count": 5
+        "count": 13
       }
     ]
   },
   "_meta": {
-    "built_at": "2026-11-28T13:16:00Z",
+    "built_at": "2026-11-28T21:04:03Z",
     "sources": {
       "manual": true,
       "linkedin": null,
       "resume": null,
-      "github": "2026-11-28T13:16:00Z"
+      "github": "2026-11-28T21:04:03Z"
     },
     "resume_pdf": false
   }
