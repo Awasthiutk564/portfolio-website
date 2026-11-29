@@ -445,10 +445,10 @@
       "repos": 16,
       "stars": 28,
       "forks": 7,
-      "contributions": 356,
-      "active_days": 84,
+      "contributions": 339,
+      "active_days": 77,
       "current_streak": 7,
-      "longest_streak": 11
+      "longest_streak": 7
     },
     "languages": {
       "C": 33497028,
@@ -461,34 +461,6 @@
       "TeX": 360
     },
     "contributions": [
-      {
-        "date": "2025-11-23",
-        "count": 1
-      },
-      {
-        "date": "2025-11-24",
-        "count": 1
-      },
-      {
-        "date": "2025-11-25",
-        "count": 1
-      },
-      {
-        "date": "2025-11-26",
-        "count": 2
-      },
-      {
-        "date": "2025-11-27",
-        "count": 2
-      },
-      {
-        "date": "2025-11-28",
-        "count": 7
-      },
-      {
-        "date": "2025-11-29",
-        "count": 3
-      },
       {
         "date": "2025-11-30",
         "count": 12
@@ -1944,16 +1916,20 @@
       {
         "date": "2026-11-28",
         "count": 13
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
       }
     ]
   },
   "_meta": {
-    "built_at": "2026-11-28T21:04:03Z",
+    "built_at": "2026-11-29T02:18:04Z",
     "sources": {
       "manual": true,
       "linkedin": null,
       "resume": null,
-      "github": "2026-11-28T21:04:03Z"
+      "github": "2026-11-29T02:18:04Z"
     },
     "resume_pdf": false
   }
