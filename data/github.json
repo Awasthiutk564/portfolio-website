@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:39:28Z",
+  "generated_at": "2026-11-29T19:25:28Z",
   "user": {
     "login": "Awasthiutk564",
     "url": "https://github.com/Awasthiutk564",
@@ -11,10 +11,10 @@
     "repos": 16,
     "stars": 28,
     "forks": 7,
-    "contributions": 340,
-    "active_days": 77,
-    "current_streak": 7,
-    "longest_streak": 7
+    "contributions": 269,
+    "active_days": 65,
+    "current_streak": 1,
+    "longest_streak": 6
   },
   "languages": {
     "C": 33497028,
@@ -27,6 +27,23 @@
     "TeX": 360
   },
   "repos": [
+    {
+      "name": "Awasthiutk564",
+      "url": "https://github.com/Awasthiutk564/Awasthiutk564",
+      "homepage": null,
+      "description": null,
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "topics": [],
+      "stars": 4,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "created_at": "2025-11-30T07:42:17Z",
+      "pushed_at": "2026-11-29T15:35:08Z"
+    },
     {
       "name": "portfolio-website",
       "url": "https://github.com/Awasthiutk564/portfolio-website",
@@ -46,24 +63,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-03-03T09:12:48Z",
-      "pushed_at": "2026-11-29T02:18:05Z"
-    },
-    {
-      "name": "Awasthiutk564",
-      "url": "https://github.com/Awasthiutk564/Awasthiutk564",
-      "homepage": null,
-      "description": null,
-      "language": "Python",
-      "languages": [
-        "Python"
-      ],
-      "topics": [],
-      "stars": 4,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "created_at": "2025-11-30T07:42:17Z",
-      "pushed_at": "2026-11-28T15:33:03Z"
+      "pushed_at": "2026-11-29T10:39:29Z"
     },
     {
       "name": "the-cherry-tree-cafe",
@@ -1657,11 +1657,11 @@
     },
     {
       "date": "2026-10-03",
-      "count": 6
+      "count": 5
     },
     {
       "date": "2026-10-04",
-      "count": 3
+      "count": 0
     },
     {
       "date": "2026-10-05",
@@ -1681,7 +1681,7 @@
     },
     {
       "date": "2026-10-09",
-      "count": 4
+      "count": 1
     },
     {
       "date": "2026-10-10",
@@ -1733,7 +1733,7 @@
     },
     {
       "date": "2026-10-22",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-10-23",
@@ -1745,7 +1745,7 @@
     },
     {
       "date": "2026-10-25",
-      "count": 17
+      "count": 3
     },
     {
       "date": "2026-10-26",
@@ -1837,19 +1837,19 @@
     },
     {
       "date": "2026-11-17",
-      "count": 6
+      "count": 0
     },
     {
       "date": "2026-11-18",
-      "count": 5
+      "count": 0
     },
     {
       "date": "2026-11-19",
-      "count": 5
+      "count": 0
     },
     {
       "date": "2026-11-20",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-11-21",
@@ -1857,31 +1857,31 @@
     },
     {
       "date": "2026-11-22",
-      "count": 6
+      "count": 0
     },
     {
       "date": "2026-11-23",
-      "count": 4
+      "count": 0
     },
     {
       "date": "2026-11-24",
-      "count": 4
+      "count": 0
     },
     {
       "date": "2026-11-25",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-11-26",
-      "count": 7
+      "count": 0
     },
     {
       "date": "2026-11-27",
-      "count": 7
+      "count": 0
     },
     {
       "date": "2026-11-28",
-      "count": 14
+      "count": 13
     },
     {
       "date": "2026-11-29",

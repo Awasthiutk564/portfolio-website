@@ -445,10 +445,10 @@
       "repos": 16,
       "stars": 28,
       "forks": 7,
-      "contributions": 340,
-      "active_days": 77,
-      "current_streak": 7,
-      "longest_streak": 7
+      "contributions": 269,
+      "active_days": 65,
+      "current_streak": 1,
+      "longest_streak": 6
     },
     "languages": {
       "C": 33497028,
@@ -1691,11 +1691,11 @@
       },
       {
         "date": "2026-10-03",
-        "count": 6
+        "count": 5
       },
       {
         "date": "2026-10-04",
-        "count": 3
+        "count": 0
       },
       {
         "date": "2026-10-05",
@@ -1715,7 +1715,7 @@
       },
       {
         "date": "2026-10-09",
-        "count": 4
+        "count": 1
       },
       {
         "date": "2026-10-10",
@@ -1767,7 +1767,7 @@
       },
       {
         "date": "2026-10-22",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-10-23",
@@ -1779,7 +1779,7 @@
       },
       {
         "date": "2026-10-25",
-        "count": 17
+        "count": 3
       },
       {
         "date": "2026-10-26",
@@ -1871,19 +1871,19 @@
       },
       {
         "date": "2026-11-17",
-        "count": 6
+        "count": 0
       },
       {
         "date": "2026-11-18",
-        "count": 5
+        "count": 0
       },
       {
         "date": "2026-11-19",
-        "count": 5
+        "count": 0
       },
       {
         "date": "2026-11-20",
-        "count": 2
+        "count": 0
       },
       {
         "date": "2026-11-21",
@@ -1891,31 +1891,31 @@
       },
       {
         "date": "2026-11-22",
-        "count": 6
+        "count": 0
       },
       {
         "date": "2026-11-23",
-        "count": 4
+        "count": 0
       },
       {
         "date": "2026-11-24",
-        "count": 4
+        "count": 0
       },
       {
         "date": "2026-11-25",
-        "count": 2
+        "count": 0
       },
       {
         "date": "2026-11-26",
-        "count": 7
+        "count": 0
       },
       {
         "date": "2026-11-27",
-        "count": 7
+        "count": 0
       },
       {
         "date": "2026-11-28",
-        "count": 14
+        "count": 13
       },
       {
         "date": "2026-11-29",
@@ -1924,12 +1924,12 @@
     ]
   },
   "_meta": {
-    "built_at": "2026-11-29T10:39:28Z",
+    "built_at": "2026-11-29T19:25:28Z",
     "sources": {
       "manual": true,
       "linkedin": null,
       "resume": null,
-      "github": "2026-11-29T10:39:28Z"
+      "github": "2026-11-29T19:25:28Z"
     },
     "resume_pdf": false
   }
