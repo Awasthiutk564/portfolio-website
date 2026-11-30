@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T02:01:38Z",
+  "generated_at": "2026-11-30T11:53:30Z",
   "user": {
     "login": "Awasthiutk564",
     "url": "https://github.com/Awasthiutk564",
     "avatar": "https://avatars.githubusercontent.com/u/241704042?v=4",
     "followers": 16,
-    "public_repos": 23
+    "public_repos": 22
   },
   "totals": {
-    "repos": 16,
+    "repos": 15,
     "stars": 28,
     "forks": 7,
-    "contributions": 269,
+    "contributions": 268,
     "active_days": 65,
     "current_streak": 0,
     "longest_streak": 6
@@ -27,21 +27,6 @@
     "TeX": 360
   },
   "repos": [
-    {
-      "name": "Chords-Web",
-      "url": "https://github.com/Awasthiutk564/Chords-Web",
-      "homepage": "https://chords.upsidedownlabs.tech/",
-      "description": "Chords is a web application that transforms your Arduino board into a powerful bio-potential signal acquisition tool, allowing you to visualize and record ECG, EMG, EOG, and EEG data directly in your browser.",
-      "language": null,
-      "languages": [],
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": true,
-      "archived": false,
-      "created_at": "2026-11-28T07:17:20Z",
-      "pushed_at": "2026-11-29T19:49:03Z"
-    },
     {
       "name": "portfolio-website",
       "url": "https://github.com/Awasthiutk564/portfolio-website",
@@ -61,7 +46,22 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-03-03T09:12:48Z",
-      "pushed_at": "2026-11-29T19:25:29Z"
+      "pushed_at": "2026-11-30T02:01:39Z"
+    },
+    {
+      "name": "Chords-Web",
+      "url": "https://github.com/Awasthiutk564/Chords-Web",
+      "homepage": "https://chords.upsidedownlabs.tech/",
+      "description": "Chords is a web application that transforms your Arduino board into a powerful bio-potential signal acquisition tool, allowing you to visualize and record ECG, EMG, EOG, and EEG data directly in your browser.",
+      "language": null,
+      "languages": [],
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": true,
+      "archived": false,
+      "created_at": "2026-11-28T07:17:20Z",
+      "pushed_at": "2026-11-29T19:49:03Z"
     },
     {
       "name": "Awasthiutk564",
@@ -98,21 +98,6 @@
       "archived": false,
       "created_at": "2026-11-28T13:34:31Z",
       "pushed_at": "2026-11-28T13:50:48Z"
-    },
-    {
-      "name": "ctc",
-      "url": "https://github.com/Awasthiutk564/ctc",
-      "homepage": null,
-      "description": "website for cherry tree cafe lkw",
-      "language": null,
-      "languages": [],
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "created_at": "2026-11-28T13:34:36Z",
-      "pushed_at": "2026-11-28T13:34:38Z"
     },
     {
       "name": "NeuroPy",
@@ -1881,7 +1866,7 @@
     },
     {
       "date": "2026-11-28",
-      "count": 13
+      "count": 12
     },
     {
       "date": "2026-11-29",

@@ -371,20 +371,6 @@
       "featured": false
     },
     {
-      "title": "ctc",
-      "repo": "ctc",
-      "tagline": null,
-      "description": "website for cherry tree cafe lkw",
-      "tags": [],
-      "url": "https://github.com/Awasthiutk564/ctc",
-      "homepage": null,
-      "language": null,
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-11-28T13:34:38Z",
-      "featured": false
-    },
-    {
       "title": "modulation classification signals",
       "repo": "modulation_classification_signals",
       "tagline": null,
@@ -439,13 +425,13 @@
       "url": "https://github.com/Awasthiutk564",
       "avatar": "https://avatars.githubusercontent.com/u/241704042?v=4",
       "followers": 16,
-      "public_repos": 23
+      "public_repos": 22
     },
     "totals": {
-      "repos": 16,
+      "repos": 15,
       "stars": 28,
       "forks": 7,
-      "contributions": 269,
+      "contributions": 268,
       "active_days": 65,
       "current_streak": 0,
       "longest_streak": 6
@@ -1915,7 +1901,7 @@
       },
       {
         "date": "2026-11-28",
-        "count": 13
+        "count": 12
       },
       {
         "date": "2026-11-29",
@@ -1928,12 +1914,12 @@
     ]
   },
   "_meta": {
-    "built_at": "2026-11-30T02:01:38Z",
+    "built_at": "2026-11-30T11:53:30Z",
     "sources": {
       "manual": true,
       "linkedin": null,
       "resume": null,
-      "github": "2026-11-30T02:01:38Z"
+      "github": "2026-11-30T11:53:30Z"
     },
     "resume_pdf": false
   }
