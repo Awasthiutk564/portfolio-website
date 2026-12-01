@@ -355,22 +355,6 @@
       "featured": true
     },
     {
-      "title": "the cherry tree cafe",
-      "repo": "the-cherry-tree-cafe",
-      "tagline": null,
-      "description": null,
-      "tags": [
-        "TypeScript"
-      ],
-      "url": "https://github.com/Awasthiutk564/the-cherry-tree-cafe",
-      "homepage": null,
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-11-28T13:50:48Z",
-      "featured": false
-    },
-    {
       "title": "modulation classification signals",
       "repo": "modulation_classification_signals",
       "tagline": null,
@@ -425,13 +409,13 @@
       "url": "https://github.com/Awasthiutk564",
       "avatar": "https://avatars.githubusercontent.com/u/241704042?v=4",
       "followers": 16,
-      "public_repos": 22
+      "public_repos": 21
     },
     "totals": {
-      "repos": 15,
+      "repos": 14,
       "stars": 28,
       "forks": 7,
-      "contributions": 268,
+      "contributions": 261,
       "active_days": 65,
       "current_streak": 0,
       "longest_streak": 6
@@ -439,10 +423,10 @@
     "languages": {
       "C": 33497028,
       "Python": 928487,
-      "TypeScript": 825935,
-      "CSS": 129579,
+      "TypeScript": 657569,
+      "CSS": 128836,
       "HTML": 124644,
-      "JavaScript": 109685,
+      "JavaScript": 109220,
       "C++": 23237,
       "TeX": 360
     },
@@ -1901,7 +1885,7 @@
       },
       {
         "date": "2026-11-28",
-        "count": 12
+        "count": 5
       },
       {
         "date": "2026-11-29",
@@ -1910,16 +1894,20 @@
       {
         "date": "2026-11-30",
         "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0
       }
     ]
   },
   "_meta": {
-    "built_at": "2026-11-30T11:53:30Z",
+    "built_at": "2026-12-01T02:38:14Z",
     "sources": {
       "manual": true,
       "linkedin": null,
       "resume": null,
-      "github": "2026-11-30T11:53:30Z"
+      "github": "2026-12-01T02:38:14Z"
     },
     "resume_pdf": false
   }
